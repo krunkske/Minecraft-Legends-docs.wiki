@@ -1,5 +1,6 @@
 # Settings.json (MinecraftLegends\…\launcher\)
 
+*  \MinecraftLegends\data\resource_packs\badger_base\gamelayer\launcher\settings.json
 * Contains all the settings
 * Hidden debug settings (crash when enabled)
 * Some of the debug settings can be copied over to the other settings panels and can be used. Ex: gfx_auto_skip_splash_fmvs = skips the 2 intro animations.
