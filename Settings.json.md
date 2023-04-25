@@ -1,13 +1,11 @@
-# settings.json
-
-**Location**
+### Location
 
 `{root}\data\resource_packs\badger_base\gamelayer\launcher\settings.json`
 
 
 ***
 
-**Overview**
+### Overview
 
 settings.json is read every time the game is loaded and tells the game how to render the settings GUI. It does not store the user's settings configuration. These are stored at `%AppData%/Minecraft Legends/minecraftpe/local/options.txt`
 
