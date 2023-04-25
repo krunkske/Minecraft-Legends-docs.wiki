@@ -21,32 +21,32 @@ the base skin files are stored in this folder. the dlc skins are stored in
 ### structure
 `tex_hero_Name_Biome_01,02,03_Type.png`
 
-The Name property in the filename refers to the name of the character. there are 6 names with each 01, 02 or 03 after the next property:
-* champion
-* guardian
-* magus
-* rabbit
-* ranger
-* warrior
+The Name property in the filename refers to the name of the character. there are 5 names with each 01, 02 or 03 after the next property:
+* **champion**
+* **guardian**
+* **magus**
+* **ranger**
+* **warrior**
 
 The Biome property in the file name refers to the biome the skin belongs to. there are 3 biome types: (add biome names)
-* bg
-* rg
-* dl
+* **bg**
+* **rg**
+* **dl**
 
 The biome property can also be empty if the skin does not belong to a specific biome.
 
 
-The Type property in the filename refers to what textures purpose is. there are 5 types: 
-* d = the skin
-* mr = lightmap of the skin
-* n = bumpmap of the skin
-* face_d = the eyes/face
-* face_mr = light map of the eyes
+The Type property in the filename refers to what the textures purpose is. there are 5 types: 
+* **d** = the skin
+* **mr** = lightmap of the skin
+* **n** = bumpmap of the skin
+* **face_d** = the eyes/face
+* **face_mr** = light map of the eyes
 
 ***
 
 ### modify
+You can modify any of the files.
 
 
 ***
