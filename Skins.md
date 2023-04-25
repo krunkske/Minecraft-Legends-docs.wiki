@@ -47,7 +47,22 @@ The Type property in the filename refers to what the textures purpose is. there 
 ***
 
 ### modify
-You can modify any of the files.
+You can choose any of the skins to modify. Above information should provide you with enough information about what files you should modify. We will provide you with a template resource pack that will include all of the textures that you can change. You can get it here: https://github.com/krunkske/Minecraft-Legends-docs/blob/1658e2ffa3673facbe5d4a9ff9cc46328ecefafe/skins_template.zip
+
+![skin template](https://github.com/krunkske/Minecraft-Legends-docs/blob/bfcbe00c057b9d08aaee58e22db8587ee600704e/skin_template_5x.png)
+
+1. Left arm
+2. Right arm
+3. (red line) Cuff on both hands
+4. Face (does not get used)
+5. 
+6. Head
+7. Cape
+8. Left leg
+9. Right leg
+10. Torso
+11. Right shoulder
+12. Left shoulder
 
 DISCLAIMER!
 In Minecraft Legends there is a Marketplace where you can buy skins. They don't officially allow any modifications to the skins. **Edit at your own risk!**
