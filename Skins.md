@@ -47,8 +47,7 @@ The Type property in the filename refers to what the textures purpose is. there 
 
 ### modify
 You can modify any of the files.
-
-![skin template](https://imgur.com/a/x15Vqzj)
+![](https://imgur.com/a/x15Vqzj)
 
 ***
 
