@@ -48,8 +48,9 @@ The Type property in the filename refers to what the textures purpose is. there 
 
 ### modify
 You can modify any of the files.
-![](https://imgur.com/a/x15Vqzj)
 
+DISCLAIMER!
+In Minecraft Legends there is a Marketplace where you can buy skins. They don't officially allow any modifications to the skins. **Edit at your own risk!**
 ***
 
 * for now on CurseForge there is an explenation/mod: https://www.curseforge.com/minecraft-legends/mods/hero-templates
