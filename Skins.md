@@ -1,4 +1,3 @@
-# work in progress
 # Skins
 adding custom skins to the game is at the moment not possble. However you can change the texture of all the available base game skins.
 
