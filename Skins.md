@@ -65,9 +65,15 @@ You can choose any of the skins to modify. Above information should provide you 
 
 DISCLAIMER!
 In Minecraft Legends there is a Marketplace where you can buy skins. They don't officially allow any modifications to the skins. **Edit at your own risk!**
+
+***
+### credits
+Skin template resource pack by Ikethepro18
+
+Skin template modified by Krunkske
 ***
 
-* for now on CurseForge there is an explenation/mod: https://www.curseforge.com/minecraft-legends/mods/hero-templates
-* Add way to make custom skin
-* Add disclaimer for why not to do this (they offer skins of their own for money)
-* Add resource pack with all the needed files/templates.
+### extra
+* for now on CurseForge there is an explanation/mod: https://www.curseforge.com/minecraft-legends/mods/hero-templates
+### To Do
+* Add more info to the page
