@@ -71,6 +71,8 @@ In Minecraft Legends there is a Marketplace where you can buy skins. They don't 
 Skin template resource pack by Ikethepro18
 
 Skin template modified by Krunkske
+
+Corresponding body parts by Ajaze and Krunkske
 ***
 
 ### extra
