@@ -42,6 +42,7 @@ The Type property in the filename refers to what the textures purpose is. there 
 * **n** = bumpmap of the skin
 * **face_d** = the eyes/face
 * **face_mr** = light map of the eyes
+* **face_n** = bump map of the eyes
 
 ***
 
