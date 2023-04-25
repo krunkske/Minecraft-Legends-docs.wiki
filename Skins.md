@@ -2,13 +2,54 @@
 # Skins
 adding custom skins to the game is at the moment not possble. However you can change the texture of all the available base game skins.
 
+***
+
 ### location
 
 `{root}\data\resource_packs\badger_base\textures\entity\`
 
+the base skin files are stored in this folder. the dlc skins are stored in
+`{root}\internalStorage\premium_cache\` (needs checking!!!!)
+
+***
+
+### info
+* add info here
+
+***
+
+### structure
+`tex_hero_Name_Biome_01,02,03_Type.png`
+
+The Name property in the filename refers to the name of the character. there are 6 names with each 01, 02 or 03 after the next property:
+* champion
+* guardian
+* magus
+* rabbit
+* ranger
+* warrior
+
+The Biome property in the file name refers to the biome the skin belongs to. there are 3 biome types: (add biome names)
+* bg
+* rg
+* dl
+
+The biome property can also be empty if the skin does not belong to a specific biome.
 
 
+The Type property in the filename refers to what textures purpose is. there are 5 types: 
+* d = the skin
+* mr = lightmap of the skin
+* n = bumpmap of the skin
+* face_d = the eyes/face
+* face_mr = light map of the eyes
 
+***
+
+### modify
+
+
+***
 
 * for now on CurseForge there is an explenation/mod: https://www.curseforge.com/minecraft-legends/mods/hero-templates
 * Add way to make custom skin
