@@ -19,5 +19,8 @@ You can edit the files with whatever Program you want. The one I recommend is Vi
 
 **Visual Studio Code Website: https://code.visualstudio.com/**
 
+### Trello board
+Link to our trello board about what we want to do: https://trello.com/invite/b/64482e9f34fc70bfb6befe40/ATTIccfecf4501e8227d157dc0def9e6297f7528B9CD/Minecraft%20Legends%20docs
+
 * add explanation on how to edit this wiki
 * add explanation for how to look a the files (vscode, notepad++, other things but vscode seems the best one to me)
