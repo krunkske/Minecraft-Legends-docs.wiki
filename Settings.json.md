@@ -1,9 +1,36 @@
-# Settings.json (MinecraftLegends\…\launcher\)
+# settings.json
 
-*  \MinecraftLegends\data\resource_packs\badger_base\gamelayer\launcher\settings.json
-* Contains all the settings
-* Hidden debug settings (crash when enabled)
-* Some of the debug settings can be copied over to the other settings panels and can be used. Ex: gfx_auto_skip_splash_fmvs = skips the 2 intro animations.
-* most of the debug menu settings either don’t show up or crash the game.
-* /Add list of all (debug) settings and if they work/what they do./
-* Hidden Profile menu with 1 setting called mp_username.
+**Location**
+
+`{root}\data\resource_packs\badger_base\gamelayer\launcher\settings.json`
+
+
+***
+
+**Overview**
+
+settings.json is read every time the game is loaded and tells the game how to render the settings GUI. It does not store the user's settings configuration. These are stored at `%AppData%/Minecraft Legends/minecraftpe/local/options.txt`
+
+
+***
+
+### Unused Settings
+
+Some options within the document are disabled (are formatted as comments) and can be re-enabled by removing the comment demarcations All of these can be found below.
+
+Settings that can be re-enabled and work in game are marked with a "**✓**" whereas ones that can't are marked with a "**✗**"
+* `ctrl_autojump` - Accessibility **✓**. Allows the user to toggle autojump
+* `gfx_tooltips` - Controller **✓**. _Unknown_. Presumably adds some form of tooltips into the game but does nothing noticeable
+* `gfx_gamepad_cursor` - Controller **✓**. _Unknown_. Presumably should enable a cursor in GUIs but does nothing noticeable
+* `mp_username` - 'Profile' (unused panel) **✗**. _Unknown_. Presumably allows the user to change their username in multiplayer
+
+### Developer Settings
+
+The document also contains hidden debug settings which crash when enabled. Comments state that published builds have the GUI disabled entirely, with the majority of settings being unavailable.
+
+Some of the debug settings can be copied over to other settings panels and work. Settings that can be re-enabled and work in game are marked with a "**✓**" whereas ones that can't are marked with a "**✗**"
+
+* `dev_showbuildinfo` - **✗**. _Unknown_. Presumably shows information about the current game build
+* `dev_showDevConsoleButton` - **✗**. _Unknown_. Maybe allows the developer console button to be shown in the controls GUI
+* `gfx_auto_skip_splash_fmvs` - **✓**. Skips the intro videos that play after the "press to start" GUI
+* `dev_allow_cinematics_skip` - **✓**. Allows unskippable cinematics to be skippied
