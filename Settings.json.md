@@ -24,7 +24,7 @@ Settings that can be re-enabled and work in game are marked with a "**✓**" whe
 
 ### Developer Settings
 
-The document also contains hidden debug settings which crash when enabled. Comments state that published builds have the GUI disabled entirely, with the majority of settings being unavailable.
+The document also contains hidden debug settings which crash the game when enabled. Comments state that published builds have the GUI disabled entirely, with the majority of settings being unavailable.
 
 Some of the debug settings can be copied over to other settings panels and work. Settings that can be re-enabled and work in game are marked with a "**✓**" whereas ones that can't are marked with a "**✗**"
 
