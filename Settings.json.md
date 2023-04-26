@@ -32,3 +32,5 @@ Some of the debug settings can be copied over to other settings panels and work.
 * `dev_showDevConsoleButton` - **✗**. _Unknown_. Maybe allows the developer console button to be shown in the controls GUI
 * `gfx_auto_skip_splash_fmvs` - **✓**. Skips the intro videos that play after the "press to start" GUI
 * `dev_allow_cinematics_skip` - **✓**. Allows unskippable cinematics to be skippied
+
+* test more dev settings
