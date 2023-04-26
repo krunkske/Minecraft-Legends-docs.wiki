@@ -72,7 +72,7 @@ Skin template resource pack by Ikethepro18
 
 Skin template modified by Krunkske
 
-Corresponding body parts by Ajaze and Krunkske
+Corresponding body parts by Ajaze and Ikethepro18
 ***
 
 ### extra
