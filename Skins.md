@@ -54,7 +54,7 @@ You can choose any of the skins to modify. Above information should provide you 
 2. Right arm
 3. (red line) Cuff on both hands
 4. Face (does not get used)
-5. 
+5. At waist down to knees
 6. Head
 7. Cape
 8. Left leg
