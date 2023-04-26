@@ -17,7 +17,7 @@ settings.json is read every time the game is loaded and tells the game how to re
 Some options within the document are disabled (are formatted as comments) and can be re-enabled by removing the comment demarcations All of these can be found below.
 
 Settings that can be re-enabled and work in game are marked with a "**✓**" whereas ones that can't are marked with a "**✗**"
-* `ctrl_autojump` - Accessibility **✓**. Allows the user to toggle autojump
+* `ctrl_autojump` - Accessibility **✓**. Allows the user to toggle autojump (check if setting works!!)
 * `gfx_tooltips` - Controller **✓**. _Unknown_. Presumably adds some form of tooltips into the game but does nothing noticeable
 * `gfx_gamepad_cursor` - Controller **✓**. _Unknown_. Presumably should enable a cursor in GUIs but does nothing noticeable
 * `mp_username` - 'Profile' (unused panel) **✗**. _Unknown_. Presumably allows the user to change their username in multiplayer
