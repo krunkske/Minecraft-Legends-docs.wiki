@@ -13,7 +13,7 @@ the base skin files are stored in this folder. the dlc skins are ,once downloade
 ***
 
 ### info
-All skins need 5 files to function: the texture of the skin, lightmap of the skin, bumpmap of the skin, texture of the eyes and the bumpmap of the eyes.
+All skins need 6 files to function: the texture of the skin, lightmap of the skin, bumpmap of the skin, texture of the eyes, lightmap of the eyes and the bumpmap of the eyes.
 
 ***
 
