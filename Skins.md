@@ -7,17 +7,20 @@ adding custom skins to the game is at the moment not possble. However you can ch
 
 `{root}\data\resource_packs\badger_base\textures\entity\`
 
-the base skin files are stored in this folder. the dlc skins are stored in
+the base skin files are stored in this folder. the dlc skins are ,once downloaded, stored in the same folder. Some files could potentially be here:
 `{root}\internalStorage\premium_cache\` (needs checking!!!!)
 
 ***
 
 ### info
-* add info here
+All skins need 5 files to function: the texture of the skin, lightmap of the skin, bumpmap of the skin, texture of the eyes and the bumpmap of the eyes.
 
 ***
 
 ### structure
+
+**This is only checked for the base skins**
+
 `tex_hero_Name_Biome_01,02,03_Type.png`
 
 The Name property in the filename refers to the name of the character. there are 5 names with each 01, 02 or 03 after the next property:
@@ -35,13 +38,13 @@ The Biome property in the file name refers to the biome the skin belongs to. the
 The biome property can also be empty if the skin does not belong to a specific biome.
 
 
-The Type property in the filename refers to what the textures purpose is. there are 5 types: 
+The Type property in the filename refers to what the textures purpose is. there are 6 types: 
 * **d** = the skin
 * **mr** = lightmap of the skin
 * **n** = bumpmap of the skin
 * **face_d** = the eyes/face
 * **face_mr** = light map of the eyes
-* **face_n** = bump map of the eyes
+* **face_n** = bumpmap of the eyes
 
 ***
 
