@@ -12,6 +12,7 @@ Textures are stored as normal .png files.
 
 ### modify
 You can modify most of the textures as long as they stay .png files and have the same name.
+* can file resolutions differ from default?
 
 ### extra
 * add special extra things
