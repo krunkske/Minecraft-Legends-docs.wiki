@@ -2,7 +2,7 @@
 LegendsLoader is a program I'm currently working on that will make it easier to replace the files for modifications to the game. It will only need one file and all the files it should replace.
 
 ## how it works
-LL will make it easier to change the game files in bunk. It can replace or change all of the game files that need to be in one simple click. Mod/texture pack makers will only need to provide the files and where they should go and Legends Loader does the rest. It will also make it easier to change the skin textures by just providing the texture and what skin you want to replace it with. LL will hopefully be released soon!
+LL will make it easier to change the game files in bulk. It can replace or change all of the game files that need to be in one simple click. Mod/texture pack makers will only need to provide the files and where they should go and Legends Loader does the rest. It will also make it easier to change the skin textures by just providing the texture and what skin you want to replace it with. LL will hopefully be released soon!
 
 ## features
 * changing the files in bulk
