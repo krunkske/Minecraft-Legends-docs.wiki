@@ -7,4 +7,7 @@ LL will make it easier to change the game files in bunk. It can replace or chang
 ## Technical stuff
 LL is made in Python and on release, the source code shall be published on this GitHub page. It works by reading a .json file that the developer provides. In that file are all of the directories of the files that need to be changed. It replaces those and will write in another .json file what files have been modified so it will be easier to remove those files and remove all of the modifications you have made.
 
+
+You can check the Trello board for what I’m currently working on: https://trello.com/invite/b/64482e9f34fc70bfb6befe40/ATTIccfecf4501e8227d157dc0def9e6297f7528B9CD/Minecraft%20Legends%20docs
+
 * add more stuff
