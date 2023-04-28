@@ -49,9 +49,11 @@ The Type property in the filename refers to what the textures purpose is. there 
 ***
 
 ### modify
-You can choose any of the skins to modify. Above information should provide you with enough information about what files you should modify. The only requirement is that the textures need to have the same file name. We will provide you with a template resource pack that will include all of the textures that you can change. You can get it here: https://github.com/krunkske/Minecraft-Legends-docs/blob/1658e2ffa3673facbe5d4a9ff9cc46328ecefafe/skins_template.zip
+You can choose any of the skins to modify. Above information should provide you with enough information about what files you should modify. The only requirement is that the textures need to have the same file name. **Each skin character type has a unique template**. We will provide you with template resource packs that will include all of the textures that you can change. You can get them on CurseForge [here](https://www.curseforge.com/minecraft-legends/mods/hero-templates)
 
-![skin template](https://github.com/krunkske/Minecraft-Legends-docs/blob/bfcbe00c057b9d08aaee58e22db8587ee600704e/skin_template_5x.png)
+#### Champion
+
+![Champion template guide](https://github.com/krunkske/Minecraft-Legends-docs/blob/main/champion_template_guide.png?raw=true)
 
 1. Left arm
 2. Right arm
@@ -65,6 +67,21 @@ You can choose any of the skins to modify. Above information should provide you 
 10. Torso
 11. Right shoulder
 12. Left shoulder
+
+#### Guardian
+
+<img src="https://github.com/krunkske/Minecraft-Legends-docs/blob/main/guardian_template_guide.png" data-canonical-src="https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.pnghttps://github.com/krunkske/Minecraft-Legends-docs/blob/main/guardian_template_guide.png" width="640" height="640" />
+
+1. Hat
+2. Head
+3. Left arm
+4. Body
+5. Right arm
+6. Waist ornament
+7. Left leg
+8. Right leg
+9. Cape
+10. Hair
 
 DISCLAIMER!
 In Minecraft Legends there is a Marketplace where you can buy skins. They don't officially allow any modifications to the skins. **Edit at your own risk!**
