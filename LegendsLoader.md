@@ -15,8 +15,29 @@ LL will make it easier to change the game files in bulk. It can replace or chang
 LL is made in Python and on release, the source code will be published on this GitHub page. It works by reading a .json file that the developer provides. In that file are all of the directories of the files that need to be changed. It replaces those and will write in another .json file what files have been modified so it will be easier to remove those files and remove all of the modifications you have made.
 
 # how to make mods
-If you want to make mods using LegendsLoader, you will need to provide all the files you have modified and a .json file with all of the file paths and where they will have to go. A template JSON file will be provided here:
+If you want to make mods using LegendsLoader, you will need to provide all the files you have modified and a .json file with all of the file paths and where they will have to go. A template JSON file will be provided here: https://github.com/krunkske/Minecraft-Legends-docs/blob/67b5fcf6a804b82990ab7e00e3c4025842133111/path.json
 
+It’s recommended to keep the same file name for now. In this file are 4 parameters:
+* type
+* all_files
+* file_path_start
+* file_path_destination
+
+### Type
+
+For now the type doesn’t matter but it will in the future. Currently, there are two mod types: skin and mod. Skin is for skins and mod is for modifications.
+
+### all_files
+
+In this parameter should be all the names of the files you have modified. If a file is not here it will not be replaced or added when LL is replacing all the files.
+
+### file_path_start
+
+In this parameter should be all the file paths of the files that you provide. The file paths need to have the right extension and destination as you expect but the path can be kind of wonky so if it doesn’t work or crashes LL try to mess around with the slashes in between the folder path.
+
+### file_path_destination
+
+Works exactly the same as file_path_start but this time where the file should go.
 
 You can check the Trello board for what I’m currently working on: https://trello.com/invite/b/64482e9f34fc70bfb6befe40/ATTIccfecf4501e8227d157dc0def9e6297f7528B9CD/Minecraft%20Legends%20docs
 
