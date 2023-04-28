@@ -39,6 +39,6 @@ In this parameter should be all the file paths of the files that you provide. Th
 
 Works exactly the same as file_path_start but this time where the file should go.
 
-You can check the Trello board for what I’m currently working on: https://trello.com/invite/b/64482e9f34fc70bfb6befe40/ATTIccfecf4501e8227d157dc0def9e6297f7528B9CD/Minecraft%20Legends%20docs
+You can check the Trello board for what I’m currently working on: https://trello.com/w/602109dd1895535a2abbc645/members/requests
 
 * add more stuff
