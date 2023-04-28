@@ -1,3 +1,5 @@
+Work in progress, Will use template later but needed somewhere to take notes. Might as well share them live as I make them.
+
 In the files there are a lot of references to the flatlands. A dev world without any terrain. 
 
 Adding:
