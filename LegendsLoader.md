@@ -1,26 +1,28 @@
 # LegendsLoader
-LegendsLoader is a program I'm currently working on that will make it easier to replace the files for modifications to the game. It will only need one file and all the files it should replace.
+LegendsLoader is a program I'm currently working on that will make it easier to replace the files for modifications to the game. You can get the Beta here: https://curseforge.com/minecraft-legends/mods/legendsloader (link is not functional yet but try).
 
 ## how it works
-LL will make it easier to change the game files in bulk. It can replace or change all of the game files that need to be in one simple click. Mod/texture pack makers will only need to provide the files and where they should go and Legends Loader does the rest. It will also make it easier to change the skin textures by just providing the texture and what skin you want to replace it with. LL will hopefully be released soon!
+LL will make it easier to change the game files in bulk. It can replace (or in the future change) all of the game files that need to be in a few clicks. Mod, Skin and texture pack makers will only need to provide the files and where they should go and LegendsLoader does the rest. It will make it easier to change the skin textures by just providing the texture and what skin you want to replace. LL is in Beta at the moment. The source code can be found here: (add source code link)
 
 ***
 
 ## features
-* changing the files in bulk
-* saving all the files that have been changed so it’s easier to revert mods
+* Change the game files in bulk for easy mod development.
+* saving all the files that have been changed so will be easier to revert mods.
 * custom skin support
-* more stuff I hope
+* custom mount skin support (not in Beta)
 
 ***
 
 ## Technical stuff
-LL is made in Python and on release, the source code will be published on this GitHub page. It works by reading a .json file that the developer provides. In that file are all of the directories of the files that need to be changed. It replaces those and will write in another .json file what files have been modified so it will be easier to remove those files and remove all of the modifications you have made.
+LL is made in Python with some standard libraries. the source is available on this GitHub page. It works by reading a .json file where all of the directories of the files that need to be changed are in. It replaces those and will write in another  file what files have been modified so it will be easier to remove those files and remove all of the modifications you have made.
 
 ***
 
 # how to load mods
 The following info should provide you with (hopefully) enough info on how to load mods or skins into the game.
+## loading mods
+First, drop the path.json file onto LL.exe or open LL and select the path.json file under the Mod tab. Now select the MCLG game folder (the folder with the MCLG exe in) and the skin you want to replace. Press Apply and if everything goes well the skin now works!
 
 ## loading skins
 First, drop the .png file onto LL.exe or open LL and select the .png file under the Skin tab. Now select the MCLG game folder (the folder with the MCLG exe in) and the skin you want to replace. Press Apply and if everything goes well the skin now works!
@@ -28,9 +30,11 @@ First, drop the .png file onto LL.exe or open LL and select the .png file under 
 ***
 
 # how to make mods
-If you want to make mods using LegendsLoader, you will need to provide all the files you have modified and a .json file with all of the file paths and where they will have to go. A template JSON file will be provided here: https://github.com/krunkske/Minecraft-Legends-docs/blob/67b5fcf6a804b82990ab7e00e3c4025842133111/path.json
+If you want to make mods for LegendsLoader, you will need to provide all the files you have modified and a .json file with all of the file paths and where they need to go. A template JSON file will be provided here: https://github.com/krunkske/Minecraft-Legends-docs/blob/67b5fcf6a804b82990ab7e00e3c4025842133111/path.json. The JSON file name should be path.json and the folder with all the files should be named FILES. It’s recommended to keep these names as they might be inportant for automatically loading mods in the future (not sure if i will do this).
 
-It’s recommended to keep the same file name for now. In this file are 4 parameters:
+### path.json
+
+In this file are 4 parameters:
 * type
 * all_files
 * file_path_start
@@ -38,7 +42,7 @@ It’s recommended to keep the same file name for now. In this file are 4 parame
 
 ### Type
 
-For now the type doesn’t matter but it will in the future. Currently, there are two mod types: skin and mod. Skin is for skins and mod is for modifications.
+For now the type doesn’t work but it will in the future. Currently, there are two mod types: skin and mod. Skin does not work so it is NOT reccomended to use this one.
 
 ### all_files
 
