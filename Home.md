@@ -3,7 +3,6 @@ I have created this Wiki to document the Minecraft Legends files and what they d
 * change this up
 
 # about me
-I’m a student ………… aaand that’s all you get to know :)
 I like tinkering with stuff, mostly software, to see what I can do with it.
 
 **Why this wiki**
